@@ -29,11 +29,11 @@ Hands-on experience with:
 
 ## 📂 Projects
 
-- AWS Cloud Deployment Projects
+- AWS Cloud Watch Dog
 - Django Web Application Deployment
-- Expense Tracker
+- F1 Bi-Analytics Hub
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn]
-- GitHub: [Your GitHub]
+- LinkedIn: https://www.linkedin.com/in/paras-gupta-dev/
+- GitHub: https://github.com/paras-gupta-io
